@@ -1,6 +1,3 @@
-/* =========================================
-   RESET E IMPOSTAZIONI BASE
-========================================= */
 * {
     margin: 0;
     padding: 0;
@@ -13,9 +10,6 @@ body {
     color: #000000;
 }
 
-/* =========================================
-   HEADER
-========================================= */
 header {
     background-color: #003672;
     color: #FFFFFF;
@@ -45,9 +39,6 @@ header nav a {
     text-decoration: none;
 }
 
-/* =========================================
-   HERO SECTION (L'IMMAGINE E I TITOLI)
-========================================= */
 .hero-page {
     max-width: 1300px;
     margin: 40px auto; 
@@ -63,20 +54,20 @@ header nav a {
     color: #000000 !important;
     margin: 0 !important;
     position: relative;
-    z-index: 3; /* IL TESTO STA SOPRA L'IMMAGINE */
+    z-index: 3;
 }
 
 .hero-page-img {
     width: 100%;
-    max-width: 623px; /* Dimensione del design Figma */
-    margin: -60px auto; /* Centra orizzontalmente e sovrappone in verticale */
+    max-width: 623px;
+    margin: -60px auto;
     position: relative;
-    z-index: 1; /* L'IMMAGINE STA SOTTO IL TESTO */
+    z-index: 1;
 }
 
 .hero-page-img img {
     width: 100%;
-    height: 372px; /* Dimensione del design Figma */
+    height: 372px;
     border-radius: 20px;
     object-fit: cover;
     display: block;
@@ -90,12 +81,9 @@ header nav a {
     color: #000000 !important;
     margin: 0 !important;
     position: relative;
-    z-index: 3; /* IL TESTO STA SOPRA L'IMMAGINE */
+    z-index: 3;
 }
 
-/* =========================================
-   MENU CITTA'
-========================================= */
 .citta-nav {
     max-width: 1300px;
     margin: 60px auto;
@@ -103,21 +91,23 @@ header nav a {
 }
 
 .citta-nav ul {
-    list-style: none !important; /* Rimuove i pallini */
+    list-style: none !important;
     padding: 0 !important;
     margin: 0 !important;
     display: flex !important;
-    justify-content: space-between !important; /* Distribuisce uniformemente le città */
+    justify-content: space-between !important;
     flex-wrap: wrap !important;
 }
 
 .citta-nav ul li {
     list-style: none !important;
+    font-size: 18px !important;
+    color: #000000 !important;
     margin: 0 !important;
 }
 
 .citta-nav ul li a {
-    text-decoration: none !important; /* Rimuove la sottolineatura */
+    text-decoration: none !important;
     color: #000000 !important;
     font-size: 18px !important;
     font-weight: 400 !important;
@@ -129,9 +119,6 @@ header nav a {
     font-weight: bold !important;
 }
 
-/* =========================================
-   SEZIONE: LA SICILIA ATTRAVERSO...
-========================================= */
 .sezione-piazze {
     max-width: 1300px;
     margin: 64px auto;
@@ -203,9 +190,6 @@ header nav a {
     color: #444;
 }
 
-/* =========================================
-   SEZIONE: ALTRE PIAZZE SICILIANE
-========================================= */
 .griglia-5-colonne {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
@@ -228,9 +212,6 @@ header nav a {
     color: #333;
 }
 
-/* =========================================
-   ICONE (FRECCETTE)
-========================================= */
 .img-wrapper {
     position: relative;
     display: block;
@@ -250,9 +231,6 @@ header nav a {
     box-shadow: 0 2px 5px rgba(0,0,0,0.2);
 }
 
-/* =========================================
-   FOOTER
-========================================= */
 footer {
     background-color: #003672;
     color: #FFFFFF;
@@ -279,7 +257,7 @@ footer {
     cursor: pointer;
 }
 
-.footer-links a {
+.footer-links span {
     color: #FFFFFF;
     margin: 0 12px;
     transition: opacity 0.2s ease;

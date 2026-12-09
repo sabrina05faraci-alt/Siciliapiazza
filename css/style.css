@@ -59,9 +59,6 @@ nav a:hover {
     text-decoration: underline;
 }
 
-/* =========================================
-   SEZIONE 1: HERO HOME (Mappa grande e sovrapposta)
-========================================= */
 .hero {
     max-width: 1308px; 
     margin: 20px auto;
@@ -114,19 +111,18 @@ nav a:hover {
 .hero-images {
     display: flex;
     gap: 16px;
-    position: relative; /* Per posizionare la mappa in modo assoluto dietro/sotto le immagini */
+    position: relative;
     min-height: 566px;
     background: none !important;
 }
 
-/* Mappa grande nella Home */
 .mappa-home {
     width: 820px !important; 
     height: auto !important;
     object-fit: contain;
     position: absolute;
     top: -20px;
-    left: -75px; /* Spostata verso destra: ora sporge solo una piccola puntina da dietro l'immagine! */
+    left: -75px;
     z-index: 0;   
     border-radius: 0;
 }
@@ -333,14 +329,10 @@ footer {
     cursor: pointer;
 }
 
-.footer-links a {
+.footer-links span {
     color: #FFFFFF;
     margin: 0 12px;
     transition: opacity 0.2s ease;
-}
-
-.footer-links a:hover {
-    text-decoration: underline;
 }
 
 @media screen and (max-width: 1350px) {
@@ -380,7 +372,6 @@ footer {
         gap: 16px;
     }
     
-    /* Nasconde la mappa della Sicilia su smartphone */
     .mappa-home {
         display: none !important;
     }
