@@ -20,45 +20,6 @@ a {
     cursor: pointer;
 }
 
-header {
-    background-color: #003672;
-    color: #FFFFFF;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 16px 48px;
-    position: sticky; 
-    top: 0;           
-    z-index: 1000;    
-}
-
-.logo {
-    font-weight: bold;
-    color: #FFFFFF;
-    text-decoration: none;
-}
-
-.logo:hover {
-    opacity: 0.85;
-}
-
-nav ul {
-    margin: 0;
-    padding: 0;
-    list-style: none;
-    display: flex;
-    gap: 32px;
-}
-
-nav a {
-    color: #FFFFFF;
-    transition: opacity 0.2s ease;
-}
-
-nav a:hover {
-    text-decoration: underline;
-}
-
 .progetto-hero {
     max-width: 1308px;
     margin: 20px auto 16px auto;
@@ -231,38 +192,6 @@ nav a:hover {
     color: #222222;
 }
 
-footer {
-    background-color: #003672;
-    color: #FFFFFF;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 24px 48px;
-    font-size: 16px;
-    font-weight: bold;
-    white-space: nowrap;
-    margin-top: 80px;
-}
-
-.socials {
-    display: flex;
-    gap: 16px;
-    align-items: center;
-}
-
-.social-icon {
-    width: 24px;
-    height: 24px;
-    border-radius: 0;
-    cursor: pointer;
-}
-
-.footer-links span {
-    color: #FFFFFF;
-    margin: 0 12px;
-    transition: opacity 0.2s ease;
-}
-
 @media screen and (max-width: 1200px) {
     .progetto-hero-content {
         display: flex;
@@ -329,12 +258,6 @@ footer {
 }
 
 @media screen and (max-width: 900px) {
-    footer {
-        flex-direction: column;
-        gap: 16px;
-        white-space: normal;
-        text-align: center;
-    }
     .cerchio-item {
         width: 280px;
         height: 280px;
@@ -343,10 +266,6 @@ footer {
 }
 
 @media screen and (max-width: 600px) {
-    header {
-        flex-direction: column;
-        gap: 16px;
-    }
 
     .features-bar-container {
         flex-direction: column;
@@ -371,4 +290,8 @@ footer {
         height: 240px;
         padding: 20px;
     }
+}
+
+footer {
+    margin-top: 80px;
 }
