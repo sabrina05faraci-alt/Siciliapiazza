@@ -155,16 +155,6 @@ a {
     white-space: nowrap; 
 }
 
-.memoria-arrow {
-    transform: rotate(0deg);
-    cursor: pointer;
-    transition: transform 0.2s ease;
-}
-
-.memoria-arrow:hover {
-    transform: translateX(6px);
-}
-
 .memoria-content {
     display: flex;
     justify-content: space-between;
